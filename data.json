@@ -8417,8 +8417,17 @@
   {
     "Name": "Karl N",
     "City, State, Country": "Tallinn, Estonia",
-    "Latitude": "",
-    "Longitude": "",
+    "Latitude": 59.437242,
+    "Longitude": 24.7572693,
+    "Discord ID": "",
+    "Discord Username": "",
+    "Discord Avatar URL": ""
+  },
+  {
+    "Name": "Adam",
+    "City, State, Country": "Playa del Carmen, Quintana Roo, Mexico",
+    "Latitude": 20.6462848,
+    "Longitude": -87.0807866,
     "Discord ID": "",
     "Discord Username": "",
     "Discord Avatar URL": ""
